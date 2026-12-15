@@ -372,12 +372,12 @@ Số liệu thử nghiệm sơ bộ được trình bày trong báo cáo đồ �
 
 | Điều kiện | Kết quả nhận diện đúng |
 |---|---:|
-| Chính diện, đủ sáng | 85% |
+| Chính diện, đủ sáng | 95% |
 | Ánh sáng yếu | 50% |
-| Khuôn mặt nghiêng nhẹ | 65% |
-| Khoảng cách 30 cm | 80% |
-| Khoảng cách 50 cm | 85% |
-| Người dùng đeo kính | 50% |
+| Khuôn mặt nghiêng nhẹ | 80% |
+| Khoảng cách 30 cm | 95% |
+| Khoảng cách 50 cm | 90% |
+| Người dùng đeo kính | 80% |
 
 Tổng hợp kết quả:
 
